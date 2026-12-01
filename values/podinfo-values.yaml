@@ -1,0 +1,4 @@
+replicaCount: 3
+ui:
+  message: "Values coming from my Git repo!"
+  color: "#2e7d32"
